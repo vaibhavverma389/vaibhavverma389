@@ -1,23 +1,46 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:1a3a4a,100:2c5364&height=200&section=header&text=Vaibhav%20Verma&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%7C%20Full%20Stack%20%26%20Applied%20AI&descSize=18&descAlignY=58&descColor=94d2bd" width="100%" alt="Vaibhav Verma, Software Engineer" />
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Vaibhav Verma. Software Engineer / Full Stack / Applied AI.">
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="How do you stop two people booking the same seat? Can a model explain why a resume matches a job? How fast can a farmer find a buyer? I study computer science at GLA University. I build web apps with React, Node.js and FastAPI, then test how they handle competing requests, slow queries and unseen data. Right now: Open to SDE internships and full-time roles starting June 2027.">
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=netlify&logoColor=94d2bd)](https://vaibhav-verma-portfolio.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaibhavverma389)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/vaibhavverma389)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vaibhav.verma.sde@gmail.com)
+<p align="center">
+  <a href="https://vaibhav-verma-portfolio.netlify.app/"><img src="assets/link-1.svg" width="32%" alt="Portfolio Vaibhav Verma"></a>
+  <a href="https://www.linkedin.com/in/vaibhavverma389"><img src="assets/link-2.svg" width="32%" alt="LinkedIn in/vaibhavverma389"></a>
+  <a href="https://github.com/vaibhavverma389/leetcode_vaibhav"><img src="assets/link-3.svg" width="32%" alt="LeetCode solutions leetcode_vaibhav"></a>
+</p>
 
-**Open to SDE internships now and full-time roles from June 2027**
+<p align="center">
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+</p>
 
-</div>
+<p align="center">
+  <a href="https://github.com/vaibhavverma389/MlPproject"><img src="assets/project-1.svg" width="49%" alt="HireMatch AI: Matches resumes to jobs and shows the sentences behind each score."></a>
+  <a href="https://github.com/vaibhavverma389/bus_bookings"><img src="assets/project-2.svg" width="49%" alt="Smart Bus Booking: Prevents double bookings and verifies payments on the server."></a>
+  <a href="https://github.com/vaibhavverma389/digital-mandi"><img src="assets/project-3.svg" width="49%" alt="Digital Mandi: Connects farmers with buyers and forecasts crop prices."></a>
+  <a href="https://github.com/vaibhavverma389/HireGenius-AI"><img src="assets/project-4.svg" width="49%" alt="HireGenius AI: Offers mock interviews and tracks job applications in real time."></a>
+</p>
 
-## About
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: java, ts, py, react, nextjs, nodejs, fastapi, pytorch, mongodb, postgres, redis, docker">
+</p>
 
-I’m a B.Tech Computer Science student at GLA University who builds full-stack and AI-powered applications with the MERN stack, TypeScript and FastAPI. I care most about the parts that break in production: concurrency, security, query performance and honest ML evaluation.
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="vaibhavverma389's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+</p>
 
-- **355+ LeetCode problems solved** ([solutions archive](https://github.com/vaibhavverma389/leetcode_vaibhav))
-- **~25–30% lower API latency** on two MongoDB applications through indexing and query projection
-- **Found and fixed 96.4% train/validation resume overlap** in a public resume-scoring dataset
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of vaibhavverma389's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+</p>
+
+<p align="center">
+  <a href="mailto:vaibhav.verma.sde@gmail.com">Email me</a> · <a href="https://leetcode.com/vaibhavverma389">LeetCode</a> · <a href="https://bus-bookings-project.vercel.app">Bus booking demo</a> · <a href="https://digital-mandi-vaibhav.vercel.app/">Digital Mandi demo</a>
+</p>
+
+<details>
+<summary><b>Project results, tech stack and education</b></summary>
 
 ## Tech Stack
 
@@ -105,15 +128,5 @@ I’m a B.Tech Computer Science student at GLA University who builds full-stack 
 
 </details>
 
-## GitHub and LeetCode
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=vaibhavverma389&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhavverma389&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Most used languages" />
-
-<img src="https://leetcard.jacoblin.cool/vaibhavverma389?theme=dark&font=Fira%20Code&ext=heatmap" width="70%" alt="LeetCode statistics" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:1a3a4a,100:0f2027&height=100&section=footer" width="100%" alt="" />
+</details>
