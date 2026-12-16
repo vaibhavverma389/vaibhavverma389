@@ -1,0 +1,23 @@
+{
+  "username":"vaibhavverma389",
+  "name":"Vaibhav Verma",
+  "accent":"#64f5c6",
+  "roles":["Software Engineer","Full Stack","Applied AI"],
+  "chips":["@vaibhavverma389","GLA University","B.Tech CSE"],
+  "headlines":["How do you stop two people booking the same seat?","Can a model explain why a resume matches a job?","How fast can a farmer find a buyer?"],
+  "about":"I study computer science at GLA University. I build web apps with React, Node.js and FastAPI, then test how they handle competing requests, slow queries and unseen data.",
+  "now":"Open to SDE internships and full-time roles starting June 2027.",
+  "links":[
+    {"kind":"website","label":"Portfolio","handle":"Vaibhav Verma","url":"https://vaibhav-verma-portfolio.netlify.app/"},
+    {"kind":"linkedin","label":"LinkedIn","handle":"in/vaibhavverma389","url":"https://www.linkedin.com/in/vaibhavverma389"},
+    {"kind":"github","label":"LeetCode solutions","handle":"leetcode_vaibhav","url":"https://github.com/vaibhavverma389/leetcode_vaibhav"}
+  ],
+  "work_subtitle":"Selected projects",
+  "projects":[
+    {"repo":"HireMatch AI","url":"https://github.com/vaibhavverma389/MlPproject","description":"Matches resumes to jobs and shows the sentences behind each score.","language":"Python","language_color":"#3572A5"},
+    {"repo":"Smart Bus Booking","url":"https://github.com/vaibhavverma389/bus_bookings","description":"Prevents double bookings and verifies payments on the server.","language":"JavaScript","language_color":"#f1e05a"},
+    {"repo":"Digital Mandi","url":"https://github.com/vaibhavverma389/digital-mandi","description":"Connects farmers with buyers and forecasts crop prices.","language":"JavaScript","language_color":"#f1e05a"},
+    {"repo":"HireGenius AI","url":"https://github.com/vaibhavverma389/HireGenius-AI","description":"Offers mock interviews and tracks job applications in real time.","language":"JavaScript","language_color":"#f1e05a"}
+  ],
+  "tools":["java","ts","py","react","nextjs","nodejs","fastapi","pytorch","mongodb","postgres","redis","docker"]
+}
